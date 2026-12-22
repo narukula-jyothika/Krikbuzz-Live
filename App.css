@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #202b3c;
+}
+
+.app {
+  min-height: 100vh;
+  text-align: center;
+}
+
+.header {
+  background: linear-gradient(135deg, #092c52, #1266a3);
+  color: white;
+  padding: 30px 15px;
+}
+
+.header h1 {
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+.header p {
+  margin: 0;
+  font-size: 17px;
+}
+
+main {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 20px;
+}
+
+main h2 {
+  color: #123c63;
+  margin: 25px 0 15px;
+}
+
+.score-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.live {
+  color: #e63946;
+  font-weight: bold;
+}
+
+.score-card h3 {
+  font-size: 22px;
+}
+
+.score-card h1 {
+  font-size: 55px;
+  color: #1266a3;
+  margin: 15px;
+}
+
+.score-card p {
+  font-size: 17px;
+}
+
+.updates {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+  margin: 15px 0;
+}
+
+.updates button {
+  background: #1266a3;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 7px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.updates button:hover {
+  background: #092c52;
+}
+
+.updates p {
+  margin: 10px;
+  line-height: 1.5;
+}
+
+.reset-btn {
+  background-color: #d62828;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 15px;
+}
+
+.reset-btn:hover {
+  background-color: #a4161a;
+}
+
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 28px;
+  }
+
+  main {
+    padding: 12px;
+  }
+
+  .score-card h1 {
+    font-size: 42px;
+  }
+
+  .updates button {
+    padding: 10px 12px;
+  }
+}
